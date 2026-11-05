@@ -3,7 +3,7 @@
   "id": "catppuccin",
   "publisher": "vale-c",
   "name": "Catppuccin for Orca",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "execution": "data",
   "description": "Soothing pastel app and terminal themes in all four Catppuccin flavors, with matching syntax colors.",
   "license": "MIT",
