@@ -1,5 +1,5 @@
 // Generates the Catppuccin app and terminal themes from the vendored palette.
-// Usage: node scripts/build.mjs           write {themes,terminal}/*.json
+// Usage: node scripts/build.mjs           write {themes,terminal}/*.json and scripts/deviations.json
 //        node scripts/build.mjs --check   exit 1 if a committed file differs from the output
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
@@ -212,23 +212,19 @@ function buildFlavor(flavor, adjustments) {
     }
   }
 
-  const syntaxColor = new Map()
-  const syntaxHex = (name) => {
-    if (!syntaxColor.has(name)) {
-      const upstream = role(name, name)
-      const shipped = readableOn(upstream, base, dark)
-      if (shipped !== upstream) {
-        adjustments.push({ flavor, role: name, upstream, shipped, ratio: contrast(shipped, base) })
-      }
-      syntaxColor.set(name, shipped)
+  const syntaxHex = (rule, name) => {
+    const upstream = role(name, name)
+    const shipped = readableOn(upstream, base, dark)
+    if (shipped !== upstream) {
+      adjustments.push({ flavor, kind: 'syntax', name: rule, role: name, upstream, shipped, ratio: contrast(shipped, base) })
     }
-    return syntaxColor.get(name)
+    return shipped
   }
   const tokenColors = SYNTAX.map(({ name, role: colorRole, fontStyle, scope }) => ({
     name,
     scope,
     settings: {
-      ...(colorRole ? { foreground: syntaxHex(colorRole) } : {}),
+      ...(colorRole ? { foreground: syntaxHex(name, colorRole) } : {}),
       ...(fontStyle ? { fontStyle } : {})
     }
   }))
@@ -274,14 +270,23 @@ assertUniqueScopes()
 const adjustments = []
 const files = Object.assign({}, ...FLAVORS.map((flavor) => buildFlavor(flavor, adjustments)))
 
-console.log('Syntax colors adjusted to reach 3:1 on base:')
-console.log('flavor     role       upstream  shipped   ratio')
-for (const { flavor, role, upstream, shipped, ratio } of adjustments) {
-  console.log(`${flavor.padEnd(10)} ${role.padEnd(10)} ${upstream}   ${shipped}   ${ratio.toFixed(2)}`)
+console.log('Colors changed in OKLCH lightness only (syntax to 3:1 on base):')
+console.log('flavor     kind    name                             role       upstream  shipped   ratio')
+for (const { flavor, kind, name, role, upstream, shipped, ratio } of adjustments) {
+  console.log(`${flavor.padEnd(10)} ${kind.padEnd(7)} ${name.padEnd(32)} ${role.padEnd(10)} ${upstream}   ${shipped}   ${ratio.toFixed(2)}`)
 }
 if (adjustments.some(({ ratio }) => ratio < MIN_SYNTAX_CONTRAST)) {
   throw new Error('an adjusted syntax color is still under 3:1')
 }
+// Read by scripts/verify.mjs, which checks that each row ships and changes lightness only.
+files['scripts/deviations.json'] = adjustments.map(({ flavor, kind, name, role, upstream, shipped }) => ({
+  theme: `catppuccin-${flavor}`,
+  kind,
+  name,
+  source: role,
+  upstream,
+  shipped
+}))
 
 const check = process.argv.includes('--check')
 const stale = []

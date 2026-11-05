@@ -1,0 +1,82 @@
+[
+  {
+    "theme": "catppuccin-latte",
+    "kind": "syntax",
+    "name": "Constants",
+    "source": "peach",
+    "upstream": "#fe640b",
+    "shipped": "#f05700"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "syntax",
+    "name": "Numbers",
+    "source": "peach",
+    "upstream": "#fe640b",
+    "shipped": "#f05700"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "syntax",
+    "name": "Operators",
+    "source": "sky",
+    "upstream": "#04a5e5",
+    "shipped": "#0092d1"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "syntax",
+    "name": "Strings",
+    "source": "green",
+    "upstream": "#40a02b",
+    "shipped": "#3d9d28"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "syntax",
+    "name": "Escapes and regular expressions",
+    "source": "pink",
+    "upstream": "#ea76cb",
+    "shipped": "#d260b5"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "syntax",
+    "name": "Macros",
+    "source": "rosewater",
+    "upstream": "#dc8a78",
+    "shipped": "#c47463"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "syntax",
+    "name": "Types",
+    "source": "yellow",
+    "upstream": "#df8e1d",
+    "shipped": "#c77700"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "syntax",
+    "name": "Attributes",
+    "source": "yellow",
+    "upstream": "#df8e1d",
+    "shipped": "#c77700"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "syntax",
+    "name": "Decorators",
+    "source": "yellow",
+    "upstream": "#df8e1d",
+    "shipped": "#c77700"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "syntax",
+    "name": "Inserted",
+    "source": "green",
+    "upstream": "#40a02b",
+    "shipped": "#3d9d28"
+  }
+]
