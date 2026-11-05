@@ -18,6 +18,57 @@
       ],
       "releases": [
         {
+          "version": "1.1.0",
+          "commit": "e0e0b97bfe1fa3b231e22179f27cd9ba4dcf2fea",
+          "contentHash": "8b979e573368a3d54947384c171a46f4f1d96b70b1d4a035ddaa30a97861f888",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Catppuccin for Orca",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Catppuccin Latte"
+            },
+            {
+              "kind": "themes",
+              "name": "Catppuccin Frappé"
+            },
+            {
+              "kind": "themes",
+              "name": "Catppuccin Macchiato"
+            },
+            {
+              "kind": "themes",
+              "name": "Catppuccin Mocha"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Catppuccin Latte"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Catppuccin Frappé"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Catppuccin Macchiato"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Catppuccin Mocha"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "images/cover-1.1.0.png",
+              "alt": "Catppuccin for Orca: the plugin name and its four flavors beside Orca's editor, cut into one diagonal slice per flavor",
+              "sha256": "3dc51f77a66c2223d7245377b4ae80553e1a167753f9de6dd5496a9ca5beeae2",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        },
+        {
           "version": "1.0.1",
           "commit": "f4144fe4c15a725c074abd5af5f74af2ed5cdacb",
           "contentHash": "ef44f3f57df5b3e4159344757a13284ac4a7a300e89d7494fc5023037a3a0734",
