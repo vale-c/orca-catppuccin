@@ -10,7 +10,7 @@ has Mocha and Latte app themes, and Orca has built-in Mocha and Latte terminal t
 adds Frappé and Macchiato, with terminal themes for them, and also colors diffs, git status, tabs
 and links.
 
-![Orca in Catppuccin Latte](images/cover-1.1.0.png)
+![Catppuccin for Orca](images/cover-1.1.0.png)
 
 ## Flavors
 
@@ -144,8 +144,10 @@ cd /path/to/orca && pnpm validate:plugin /path/to/orca-catppuccin
   in `scripts/derived-tokens.json` with the reason Orca's own value is right.
 
 `scripts/theme.spec.ts` drives a real Orca build. It loads the plugin, selects each flavor, checks
-the painted app tokens and editor colors, and saves the cover and an editor and a terminal
-screenshot per flavor. Copy it into the Orca checkout's `tests/e2e/` and run from there:
+the painted app tokens and editor colors, and saves an editor and a terminal screenshot per
+flavor. `scripts/cover.mjs` then composes the cover from those screenshots
+(`ORCA_DIR=/path/to/orca node scripts/cover.mjs . <shots dir> images/cover-<version>.png`).
+Copy the spec into the Orca checkout's `tests/e2e/` and run from there:
 
 ```sh
 ORCA_THEME_PLUGIN_DIR=/path/to/orca-catppuccin ORCA_THEME_SHOTS_DIR=/tmp/catppuccin-shots \

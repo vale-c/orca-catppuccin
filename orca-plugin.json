@@ -60,6 +60,6 @@
   "capabilities": [],
   "cover": {
     "path": "images/cover-1.1.0.png",
-    "alt": "Orca in Catppuccin Latte, with the workspace sidebar, syntax-highlighted TypeScript in the editor and git status colors in the file explorer"
+    "alt": "Catppuccin for Orca: the plugin name and its four flavors beside Orca's editor, cut into one diagonal slice per flavor"
   }
 }
