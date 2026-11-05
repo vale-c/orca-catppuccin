@@ -1,0 +1,13 @@
+{
+  "--worktree-sidebar": "Follows --sidebar, mantle, which is sideBar.background in catppuccin/vscode. Upstream has one sidebar color, so the workspace list sits on it too.",
+  "--worktree-sidebar-foreground": "Follows --sidebar-foreground, text, for the same reason as --worktree-sidebar.",
+  "--worktree-sidebar-accent": "Follows --sidebar-accent, surface0, the hovered-row fill of every list upstream.",
+  "--worktree-sidebar-accent-foreground": "Follows --sidebar-accent-foreground, text.",
+  "--worktree-sidebar-border": "Follows --sidebar-border, surface0.",
+  "--worktree-sidebar-ring": "Follows --sidebar-ring, mauve, upstream's one focus color.",
+  "--worktree-sidebar-active-border": "catppuccin/vscode sets no border for the selected list row (list.activeSelectionBackground only). Orca's faint mix of the sidebar border keeps the fill as the main cue.",
+  "--chat-user-message": "catppuccin/vscode sets no chat.requestBackground or inlineChat.background, and the style guide names no chat color, so Orca's light tint of the text over the chat background is used.",
+  "--diff-added-gutter": "catppuccin/vscode sets no diffEditorGutter.insertedLineBackground. Orca tints --diff-added, upstream's green gutter bar, for the gutter, which keeps that hue.",
+  "--diff-removed-gutter": "catppuccin/vscode sets no diffEditorGutter.removedLineBackground. Orca tints --diff-removed, upstream's red gutter bar, for the gutter, which keeps that hue.",
+  "--git-decoration-modified": "Frappé, Macchiato and Mocha set upstream's yellow. Latte's yellow leaves the sRGB gamut, and so changes hue, before it reaches 3:1 on mantle, so Latte keeps Orca's own modified color, a dark amber."
+}

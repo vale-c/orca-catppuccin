@@ -1,6 +1,86 @@
 [
   {
     "theme": "catppuccin-latte",
+    "kind": "app",
+    "name": "--host-badge-foreground",
+    "source": "badge.foreground",
+    "upstream": "#4c4f69",
+    "shipped": "#494c66"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "app",
+    "name": "--tab-active-foreground",
+    "source": "tab.activeForeground",
+    "upstream": "#8839ef",
+    "shipped": "#8637ed"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "app",
+    "name": "--tab-inactive-foreground",
+    "source": "tab.inactiveForeground",
+    "upstream": "#9ca0b0",
+    "shipped": "#646877"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "app",
+    "name": "--text-link",
+    "source": "textLink.foreground",
+    "upstream": "#1e66f5",
+    "shipped": "#1a62f1"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "app",
+    "name": "--diff-added",
+    "source": "editorGutter.addedBackground",
+    "upstream": "#40a02b",
+    "shipped": "#198000"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "app",
+    "name": "--git-decoration-added",
+    "source": "gitDecoration.addedResourceForeground",
+    "upstream": "#40a02b",
+    "shipped": "#379720"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "app",
+    "name": "--git-decoration-renamed",
+    "source": "gitDecoration.untrackedResourceForeground",
+    "upstream": "#40a02b",
+    "shipped": "#379720"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "app",
+    "name": "--git-decoration-untracked",
+    "source": "gitDecoration.untrackedResourceForeground",
+    "upstream": "#40a02b",
+    "shipped": "#379720"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "app",
+    "name": "--git-decoration-copied",
+    "source": "gitDecoration.untrackedResourceForeground",
+    "upstream": "#40a02b",
+    "shipped": "#379720"
+  },
+  {
+    "theme": "catppuccin-latte",
+    "kind": "app",
+    "name": "--git-decoration-ignored",
+    "source": "gitDecoration.ignoredResourceForeground",
+    "upstream": "#9ca0b0",
+    "shipped": "#808494"
+  },
+  {
+    "theme": "catppuccin-latte",
     "kind": "syntax",
     "name": "Constants",
     "source": "peach",
@@ -78,5 +158,37 @@
     "source": "green",
     "upstream": "#40a02b",
     "shipped": "#3d9d28"
+  },
+  {
+    "theme": "catppuccin-frappe",
+    "kind": "app",
+    "name": "--tab-inactive-foreground",
+    "source": "tab.inactiveForeground",
+    "upstream": "#737994",
+    "shipped": "#8d93af"
+  },
+  {
+    "theme": "catppuccin-frappe",
+    "kind": "app",
+    "name": "--diff-removed",
+    "source": "editorGutter.deletedBackground",
+    "upstream": "#e78284",
+    "shipped": "#fe9798"
+  },
+  {
+    "theme": "catppuccin-macchiato",
+    "kind": "app",
+    "name": "--tab-inactive-foreground",
+    "source": "tab.inactiveForeground",
+    "upstream": "#6e738d",
+    "shipped": "#8287a2"
+  },
+  {
+    "theme": "catppuccin-mocha",
+    "kind": "app",
+    "name": "--tab-inactive-foreground",
+    "source": "tab.inactiveForeground",
+    "upstream": "#6c7086",
+    "shipped": "#7d8197"
   }
 ]
